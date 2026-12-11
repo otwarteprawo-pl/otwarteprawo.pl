@@ -1,11 +1,11 @@
 ---
 name: research
-description: Research Polish law by an act's address and a date with otwarteprawo.pl. Quote a provision as it read on that date, citing its eId, the Dziennik Ustaw or Monitor Polski PDF and how the text was verified. Use when the user asks what a Polish ustawa, kodeks or rozporządzenie says, now or on a date, e.g. "co mówi art. 299 ksh", "brzmienie art. 113 ust. 1 ustawy o VAT na dzień 1 stycznia 2020", "stan prawny na dzień", "jaki przepis reguluje", "Dz.U. 2016 poz. 1444".
+description: Research Polish law by an act's address and a date with Otwarte Prawo. Quote a provision as it read on that date, citing its eId, the Dziennik Ustaw or Monitor Polski PDF and how the text was verified. Use when the user asks what a Polish ustawa, kodeks or rozporządzenie says, now or on a date, e.g. "co mówi art. 299 ksh", "brzmienie art. 113 ust. 1 ustawy o VAT na dzień 1 stycznia 2020", "stan prawny na dzień", "jaki przepis reguluje", "Dz.U. 2016 poz. 1444".
 ---
 
 # Research a provision by address and date
 
-Answer a question about Polish law from the text the otwarteprawo.pl server returns, as it read
+Answer a question about Polish law from the text the Otwarte Prawo server returns, as it read
 on a date, and cite every fragment so the user can check it against the official journal.
 
 Answer in the user's language. Legal terms stay in Polish where translation would lose
@@ -145,8 +145,8 @@ radcowska).
 
 ## When a call fails
 
-- "Sign in to otwarteprawo.pl to use this tool.", or "The API key was refused": the user is
+- A refusal that asks the user to sign in, or "The API key was refused": the user is
   not signed in, or their key was revoked. They sign in again from the client's connector
-  settings (`/mcp` in Claude Code), with the e-mail address otwarteprawo.pl confirms.
+  settings, with the e-mail address Otwarte Prawo confirms.
 - A quota message: say when it resets, as the message gives it.
 - The search index is unavailable: `get_provision` still answers for a known `eli` and `eid`.

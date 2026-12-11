@@ -1,11 +1,11 @@
 ---
 name: citation-check
-description: Check every citation of Polish law in a draft (pismo, opinia, umowa, wniosek) against the text in force on a date, with otwarteprawo.pl. Report, per citation, whether the act is law on that date, whether the unit exists, whether a quotation matches the text, and the Dziennik Ustaw or Monitor Polski PDF to check against. Use for requests like "sprawdź cytowania w projekcie", "czy te przepisy są aktualne na dzień", "zweryfikuj podstawę prawną", "check the citations in this draft".
+description: Check every citation of Polish law in a draft (pismo, opinia, umowa, wniosek) against the text in force on a date, with Otwarte Prawo. Report, per citation, whether the act is law on that date, whether the unit exists, whether a quotation matches the text, and the Dziennik Ustaw or Monitor Polski PDF to check against. Use for requests like "sprawdź cytowania w projekcie", "czy te przepisy są aktualne na dzień", "zweryfikuj podstawę prawną", "check the citations in this draft".
 ---
 
 # Check a draft's citations as of a date
 
-Check each citation of a Polish act in the user's draft against the text the otwarteprawo.pl
+Check each citation of a Polish act in the user's draft against the text the Otwarte Prawo
 server returns for a date. Report what the tool shows for each one, including where it shows
 nothing.
 
@@ -147,9 +147,9 @@ tajemnica radcowska).
 
 ## When a call fails
 
-- "Sign in to otwarteprawo.pl to use this tool.", or "The API key was refused": the user is
+- A refusal that asks the user to sign in, or "The API key was refused": the user is
   not signed in, or their key was revoked. They sign in again from the client's connector
-  settings (`/mcp` in Claude Code), with the e-mail address otwarteprawo.pl confirms.
+  settings, with the e-mail address Otwarte Prawo confirms.
 - A quota message: say when it resets, as the message gives it, and which citations are still
   unchecked.
 - The search index is unavailable: `get_provision` still answers for a known `eli` and `eid`.

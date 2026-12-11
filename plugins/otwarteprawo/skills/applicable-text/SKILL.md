@@ -1,12 +1,12 @@
 ---
 name: applicable-text
-description: Find which text of a Polish law provision applied on the date of an event (zawarcie umowy, powstanie obowiązku podatkowego, wydanie decyzji, czyn), with otwarteprawo.pl. Quote the provision as it read on that date, show whether it has changed since, and cite the Dziennik Ustaw or Monitor Polski PDF. Use for requests like "jakie brzmienie obowiązywało w dniu zdarzenia", "stan prawny na dzień zawarcia umowy", "który przepis stosować do zdarzenia z 2019 r.", "przepisy przejściowe".
+description: Find which text of a Polish law provision applied on the date of an event (zawarcie umowy, powstanie obowiązku podatkowego, wydanie decyzji, czyn), with Otwarte Prawo. Quote the provision as it read on that date, show whether it has changed since, and cite the Dziennik Ustaw or Monitor Polski PDF. Use for requests like "jakie brzmienie obowiązywało w dniu zdarzenia", "stan prawny na dzień zawarcia umowy", "który przepis stosować do zdarzenia z 2019 r.", "przepisy przejściowe".
 ---
 
 # The text that applied on the date of an event
 
 Find the wording of a provision on the date an event happened, with the text the
-otwarteprawo.pl server returns, and show whether that wording has changed since.
+Otwarte Prawo server returns, and show whether that wording has changed since.
 
 Answer in the user's language. Legal terms stay in Polish where translation would lose
 precision (ustawa, ustęp, przepisy przejściowe, tekst jednolity).
@@ -144,8 +144,8 @@ adwokacka, tajemnica radcowska).
 
 ## When a call fails
 
-- "Sign in to otwarteprawo.pl to use this tool.", or "The API key was refused": the user is
+- A refusal that asks the user to sign in, or "The API key was refused": the user is
   not signed in, or their key was revoked. They sign in again from the client's connector
-  settings (`/mcp` in Claude Code), with the e-mail address otwarteprawo.pl confirms.
+  settings, with the e-mail address Otwarte Prawo confirms.
 - A quota message: say when it resets, as the message gives it.
 - The search index is unavailable: `get_provision` still answers for a known `eli` and `eid`.
