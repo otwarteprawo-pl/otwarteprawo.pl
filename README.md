@@ -79,9 +79,10 @@ przyciskiem +. Cowork nie został jeszcze sprawdzony z tą wersją.
 
 ### ChatGPT i Codex
 
-Ten sam katalog `plugins/otwarteprawo` jest też wtyczką do katalogu wtyczek OpenAI: plik
-`plugin.json` i `mcp.json` w jego głównym folderze oraz te same umiejętności w `skills/`.
-`scripts/openai-zip.sh` pakuje je do pliku ZIP, który przesyła się do OpenAI. Wtyczka nie
+Ta sama wtyczka trafia też do katalogu wtyczek OpenAI. Jej pliki `plugin.json` i `mcp.json`
+leżą w folderze `openai/`, poza folderem wtyczki do Claude, a umiejętności są wspólne:
+`plugins/otwarteprawo/skills/`. `scripts/openai-zip.sh` składa z nich i z ikony wtyczki plik
+ZIP, który przesyła się do OpenAI. Wtyczka nie
 figuruje jeszcze w katalogu OpenAI.
 
 ### Licencja
@@ -162,9 +163,10 @@ is not yet tried with this version.
 
 ### ChatGPT and Codex
 
-The same `plugins/otwarteprawo` directory is also a plugin for OpenAI's plugin directory: the
-`plugin.json` and `mcp.json` at its root, and the same skills in `skills/`.
-`scripts/openai-zip.sh` packs them into the ZIP uploaded to OpenAI. The plugin is not yet
+The same plugin goes to OpenAI's plugin directory too. Its `plugin.json` and `mcp.json` live
+in `openai/`, outside the Claude plugin's folder, and the skills are shared:
+`plugins/otwarteprawo/skills/`. `scripts/openai-zip.sh` assembles them and the plugin's icon
+into the ZIP uploaded to OpenAI. The plugin is not yet
 listed in OpenAI's directory.
 
 ### License
