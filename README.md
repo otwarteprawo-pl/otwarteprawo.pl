@@ -70,8 +70,8 @@ wysyła tylko adres aktu, eId przepisu i datę. Zob.
 
 ### Stan
 
-To repozytorium jest publiczne. Wtyczka jest przekazywana bezpośrednio i nie figuruje w żadnym
-katalogu. Claude Code loguje się przy połączeniu. claude.ai loguje się po kliknięciu Connect
+To repozytorium jest publiczne. Wtyczka i jej łącznik figurują w katalogu Anthropic (Claude
+Code, Cowork i aplikacje Claude); można ją też dodać bezpośrednio z tego repozytorium. Claude Code loguje się przy połączeniu. claude.ai loguje się po kliknięciu Connect
 na karcie Connectors wtyczki. Claude Desktop korzysta z tego samego konta co claude.ai,
 więc wtyczka i jej połączenie są tam od razu. To samo dotyczy dodatku Claude for Microsoft
 365 w Wordzie (sprawdzone w Wordzie w przeglądarce): wtyczka i jej łącznik są dostępne pod
@@ -154,8 +154,8 @@ date. See the [privacy notice](https://www.otwarteprawo.pl/prywatnosc).
 
 ### Status
 
-This repository is public. The plugin is handed out directly and is not listed in any
-directory. Claude Code signs in when it connects. claude.ai signs in when you click Connect on
+This repository is public. The plugin and its connector are listed in Anthropic's directory
+(Claude Code, Cowork and the Claude apps); it can also be added straight from this repository. Claude Code signs in when it connects. claude.ai signs in when you click Connect on
 the plugin's Connectors tab. Claude Desktop shares the claude.ai account, so the plugin and
 its connection are already there. The same holds for the Claude for Microsoft 365 add-in in
 Word (tried in Word on the web): the plugin and its connector are under the + button. Cowork
